@@ -21,6 +21,9 @@ Windows. Current Yuri release: **v1.0.0**.
 
 ## Features
 
+<img width="1000" height="650" alt="image" src="https://github.com/user-attachments/assets/c0843158-dea7-4573-9b43-15fd447bcd1a" />
+
+
 ### Character & Combat
 
 - Damage multiplier.
